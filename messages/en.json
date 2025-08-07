@@ -1,0 +1,64 @@
+{
+    "PublicPage": {
+        "title": "Test task for Trainee Fullstack Developer position",
+        "loginButton": "Login",
+        "registerButton": "Register"
+    },
+    "AuthPage": {
+        "title": "Authorization",
+        "loginButton": "Login",
+        "registerButton": "Register",
+        "loginDescription": "Please log in to continue",
+        "registerDescription": "Please register to continue",
+        "error": "Authorization error, please try again",
+        "emailPlaceholder": "Your email",
+        "passwordPlaceholder": "Your password",
+        "namePlaceholder": "Your name",
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "passwordMinLength": "Password must be at least 6 characters long",
+        "invalidEmail": "Invalid email format",
+        "loginSuccessTitle": "Login successful",
+        "registerSuccessTitle": "Registration successful",
+        "loginSuccessMessage": "Login successful, redirecting to home page...",
+        "registerSuccessMessage": "Login to your account to continue."
+    },
+    "DashboardLayout": {
+        "headerTitle": "Test task",
+        "languageSwitcher": "LANG",
+        "languageSwitcherTitle": "Select language",
+        "ukrainian": "Ukrainian",
+        "english": "English",
+        "dashboardNav": "Dashboard",
+        "profileNav": "Profile",
+        "productsNav": "Products"
+    },
+    "DashboardPage": {
+        "title": "Dashboard",
+        "description": "This is the dashboard page for logged in users only (protected route)"
+    },
+    "ProfilePage": {
+        "title": "Profile",
+        "name": "Name",
+        "email": "Email",
+        "logoutButton": "Logout",
+        "logoutSuccessTitle": "Logout successful",
+        "logoutSuccessMessage": "Logout successful, redirecting to login page..."
+    },
+    "ProductsPage": {
+        "title": "Products",
+        "noProducts": "No products found.",
+        "createProduct": "Create product"
+    },
+    "CreateProductPage": {
+        "title": "Create product",
+        "nameLabel": "Product name",
+        "namePlaceholder": "Enter product name",
+        "priceLabel": "Product price",
+        "descriptionLabel": "Product description",
+        "descriptionPlaceholder": "Enter product description",
+        "price": "Price",
+        "description": "Description",
+        "createButton": "Create"
+    }
+}

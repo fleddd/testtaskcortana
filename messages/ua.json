@@ -1,0 +1,64 @@
+{
+    "PublicPage": {
+        "title": "Тестове завдання для посади Trainee Fullstack Developer",
+        "loginButton": "Увійти",
+        "registerButton": "Реєстрація"
+    },
+    "AuthPage": {
+        "title": "Авторизація",
+        "loginButton": "Увійти",
+        "registerButton": "Зареєструватися",
+        "loginDescription": "Будь ласка, увійдіть, щоб продовжити",
+        "registerDescription": "Будь ласка, зареєструйтесь, щоб продовжити",
+        "error": "Помилка авторизації, спробуйте ще раз",
+        "emailPlaceholder": "Ваш email",
+        "passwordPlaceholder": "Ваш пароль",
+        "namePlaceholder": "Ваше ім’я",
+        "nameRequired": "Ім’я є обов’язковим",
+        "emailRequired": "Email є обов’язковим",
+        "passwordMinLength": "Пароль має містити щонайменше 6 символів",
+        "invalidEmail": "Неправильний формат email",
+        "loginSuccessTitle": "Успішний вхід",
+        "registerSuccessTitle": "Успішна реєстрація",
+        "loginSuccessMessage": "Вхід виконано, перенаправлення на головну сторінку...",
+        "registerSuccessMessage": "Увійдіть до свого облікового запису, щоб продовжити."
+    },
+    "DashboardLayout": {
+        "headerTitle": "Тестове завдання",
+        "languageSwitcher": "МОВА",
+        "languageSwitcherTitle": "Оберіть мову",
+        "ukrainian": "Українська",
+        "english": "Англійська",
+        "dashboardNav": "Панель",
+        "profileNav": "Профіль",
+        "productsNav": "Товари"
+    },
+    "DashboardPage": {
+        "title": "Панель",
+        "description": "Ця сторінка доступна тільки для зареєстрованих користувачів (захищений роут)"
+    },
+    "ProfilePage": {
+        "title": "Профіль",
+        "name": "Ім’я",
+        "email": "Емейл",
+        "logoutButton": "Вийти",
+        "logoutSuccessTitle": "Вихід успішний",
+        "logoutSuccessMessage": "Вихід успішно, перенаправлення на сторінку авторизації..."
+    },
+    "ProductsPage": {
+        "title": "Товари",
+        "noProducts": "Немає товарів.",
+        "createProduct": "Створити товар"
+    },
+    "CreateProductPage": {
+        "title": "Створити товар",
+        "nameLabel": "Назва товару",
+        "namePlaceholder": "Введіть назву товару",
+        "priceLabel": "Ціна товару",
+        "descriptionLabel": "Опис товару",
+        "descriptionPlaceholder": "Введіть опис товару",
+        "price": "Ціна",
+        "description": "Опис",
+        "createButton": "Створити"
+    }
+}
